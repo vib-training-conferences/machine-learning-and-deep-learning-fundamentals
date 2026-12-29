@@ -5,6 +5,14 @@ authors:
   family-names: Heyse
   affiliation: VIB
   orcid: 0000-0003-2179-0366
+- given-names: Leander
+  family-names: Meuris
+  affiliation: VIB
+  orcid: 0000-0001-8940-3022
+- given-names: Jasper
+  family-names: Zuallaert
+  affiliation: VIB
+  orcid: 0000-0003-1491-4914
 contact:
 - given-names: Jolan
   family-names: Heyse
@@ -13,17 +21,17 @@ contact:
 title: "Machine Learning and Deep Learning Fundamentals"
 version: v1.0.0
 doi: ~
-date-released: 2026-04-01
+date-released: 2026-12-29
 keywords:
 - Machine Learning
 - Deep Learning
 - Neural Networks
 - Data Science
 license: CC-BY
-repository-code: https://github.com/vib-tcp/machine-learning-and-deep-learning-fundamentals
+repository-code: https://github.com/vib-training-conferences/machine-learning-and-deep-learning-fundamentals
 type: lesson
 abstract: "This two-day, hands-on workshop introduces researchers with little or no prior experience to the fundamentals of machine learning and deep learning, focusing on practical, data-driven methods. Participants learn to process data and build predictive models—including neural networks—using clear explanations and Jupyter notebook exercises they can apply directly to their own research."
 identifiers:
 - type: url
-  value: https://github.com/vib-tcp/machine-learning-and-deep-learning-fundamentals
-  version: v2026.04
+  value: https://github.com/vib-training-conferences/machine-learning-and-deep-learning-fundamentals
+  version: v2026.11

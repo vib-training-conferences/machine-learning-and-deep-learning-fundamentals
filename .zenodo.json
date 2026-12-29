@@ -1,6 +1,6 @@
 {
   "title": "Machine Learning and Deep Learning Fundamentals",
-  "version": "v2026.04",
+  "version": "v2026.11",
   "license": "CC-BY",
   "upload_type": "lesson",
   "description": "<p>This two-day, hands-on workshop introduces researchers with little or no prior experience to the fundamentals of machine learning and deep learning, focusing on practical, data-driven methods. Participants learn to process data and build predictive models—including neural networks—using clear explanations and Jupyter notebook exercises they can apply directly to their own research.<\/p>",
@@ -24,11 +24,23 @@
       "affiliation": "VIB",
       "orcid": "0000-0003-2179-0366",
       "type": "contactperson"
+    },
+    {
+      "name": "Meuris, Leander",
+      "affiliation": "VIB",
+      "orcid": "0000-0001-8940-3022",
+      "type": "contactperson"
+    },
+    {
+      "name": "Zuallaert, Jasper",
+      "affiliation": "VIB",
+      "orcid": "0000-0003-1491-4914",
+      "type": "contactperson"
     }
   ],
   "communities": [
     {
-      "identifier": "vibtcp"
+      "identifier": "vib-training-conferences"
     }
   ]
 }
